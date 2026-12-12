@@ -21,7 +21,21 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 
 ---
 
-## 💻 02. Featured Repositories
+## 📚 02. Horas Complementares — Technology Learning Catalog
+
+An open catalog of technology learning opportunities, documenting courses, professional certifications, bootcamps, specializations, events and educational resources from 32 institutions.
+
+- 🎓 **117 courses** and **5 events** cataloged
+- 🏛️ **32 institutions** documented
+- 🧭 Structured metadata for cost, duration, format, language and certificates
+- 🔎 Curated guides for free opportunities, learning paths, subjects and featured programs
+- 📈 **20 public digital badges** and **29 public credential links**
+
+Built to make technology education easier to discover, compare and navigate. Explore the [project catalog](https://github.com/777SevenSeven/horas-complementares/blob/main/CATALOG.md), [free opportunities](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/custos/gratuito.md), [learning paths](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/trilhas/) and [repository overview](https://github.com/777SevenSeven/horas-complementares).
+
+---
+
+## 💻 03. Featured Repositories
 
 Two continuously updated repositories documenting problem-solving approaches, accepted solutions and technical learning.
 
@@ -37,14 +51,15 @@ Documented solutions with Big-O complexity analysis, organized by problem.
 
 Accepted solutions organized by category and difficulty.
 
-- 🎯 **626+ accepted submissions**
-- 🧮 **382 unique problems solved**
+- 🎯 **866+ accepted submissions**
+- 🧮 **546 unique problems solved**
+- 🗂️ **7 programming languages + SQL**
 - 📊 Difficulty levels 1–9
 - 📝 Advanced walkthroughs and alternative approaches planned
 
 ---
 
-## 🛡️ 03. Cybersecurity & Practical Labs
+## 🛡️ 04. Cybersecurity & Practical Labs
 
 Hands-on security research, controlled lab environments and technical training.
 
@@ -59,7 +74,7 @@ Hands-on security research, controlled lab environments and technical training.
 
 ---
 
-## 📊 04. GitHub Activity
+## 📊 05. GitHub Activity
 
 [![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=777SevenSeven&show_icons=true&theme=radical&include_all_commits=true&count_private=true)](https://github.com/777SevenSeven)
 
