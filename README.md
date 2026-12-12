@@ -1,6 +1,6 @@
 **Product Management | Software Engineering | MVP Execution**
 
-[![DevTools Enabler](https://img.shields.io/badge/DevTools_Enabler-Live_in_3_Browser_Stores-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh)
+[![DevTools Enabler](https://img.shields.io/badge/DevTools_Enabler-Available_in_3_Browser_Stores-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh)
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh)
 [![Edge Add-ons](https://img.shields.io/badge/Edge_Add--ons-Install-0c83f8?style=flat-square&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca)
@@ -14,8 +14,8 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 
 | Distribution | Status |
 | :--- | :--- |
-| [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · Hundreds of installs |
-| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca) | Published · Dozens of installs |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 net installs · ~79 weekly active users |
+| [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca) | Published · ~48 weekly active users |
 | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published |
 | [Source Code](https://github.com/777SevenSeven/Chromium) | Manifest V3 · JavaScript |
 
@@ -23,13 +23,14 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 
 ## 📚 02. Horas Complementares — Technology Learning Catalog
 
-An open catalog of technology learning opportunities, documenting courses, professional certifications, bootcamps, specializations, events and educational resources from 32 institutions.
+An open catalog of technology learning opportunities, documenting courses, professional certification programs, bootcamps, specializations, events and educational resources from 32 institutions.
 
 - 🎓 **117 courses** and **5 events** cataloged
 - 🏛️ **32 institutions** documented
 - 🧭 Structured metadata for cost, duration, format, language and certificates
 - 🔎 Curated guides for free opportunities, learning paths, subjects and featured programs
-- 📈 **20 public digital badges** and **29 public credential links**
+- 🏅 **20 digital badge opportunities** cataloged
+- 🔗 **29 public credential and verification links** indexed
 
 Built to make technology education easier to discover, compare and navigate. Explore the [project catalog](https://github.com/777SevenSeven/horas-complementares/blob/main/CATALOG.md), [free opportunities](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/custos/gratuito.md), [learning paths](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/trilhas/) and [repository overview](https://github.com/777SevenSeven/horas-complementares).
 
@@ -45,7 +46,6 @@ Documented solutions with Big-O complexity analysis, organized by problem.
 
 - 🏆 **SQL 50: 100% completed**
 - 🧩 **49+ documented solutions**
-- 📈 Hard-problem walkthroughs planned
 
 ### 🐝 [Beecrowd Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions)
 
@@ -55,7 +55,6 @@ Accepted solutions organized by category and difficulty.
 - 🧮 **546 unique problems solved**
 - 🗂️ **7 programming languages + SQL**
 - 📊 Difficulty levels 1–9
-- 📝 Advanced walkthroughs and alternative approaches planned
 
 ---
 
