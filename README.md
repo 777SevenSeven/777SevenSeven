@@ -12,9 +12,9 @@
 
 A lightweight, Manifest V3 browser extension that restores access to DevTools (F12), context menus and text selection on restrictive websites. Local-first, with no data collection.
 
-| Distribution | Status |
+| Platform | Distribution & Usage |
 | :--- | :--- |
-| [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 net installs · ~79 weekly active users |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 cumulative net installs · ~79 weekly active users |
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca) | Published · ~48 weekly active users |
 | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published |
 | [Source Code](https://github.com/777SevenSeven/Chromium) | Manifest V3 · JavaScript |
@@ -23,7 +23,7 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 
 ## 📚 02. Horas Complementares — Technology Learning Catalog
 
-An open catalog of technology learning opportunities, documenting courses, professional certification programs, bootcamps, specializations, events and educational resources from 32 institutions.
+An open catalog of technology learning opportunities, including courses, professional certification programs, bootcamps, specializations, events and educational resources, with offerings from 32 institutions.
 
 - 🎓 **117 courses** and **5 events** cataloged
 - 🏛️ **32 institutions** documented
@@ -60,7 +60,7 @@ Accepted solutions organized by category and difficulty.
 
 ## 🛡️ 04. Cybersecurity & Practical Labs
 
-Hands-on security research, controlled lab environments and technical training.
+Practical cybersecurity training focused on web security, penetration testing fundamentals, vulnerability analysis and security documentation.
 
 [![TryHackMe Profile](https://raw.githubusercontent.com/777SevenSeven/777SevenSeven/main/assets/thm_propic.png)](https://tryhackme.com/p/andreQueiroz)
 
