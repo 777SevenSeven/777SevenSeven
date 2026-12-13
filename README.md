@@ -16,7 +16,7 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 | :--- | :--- |
 | [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 cumulative net installs · ~79 weekly active users |
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca) | Published · ~48 weekly active users |
-| [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published |
+| [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published · 18 downloads (365d) · ~1 daily active user avg (365d) · ~3 DAU recent avg | 
 | [Source Code](https://github.com/777SevenSeven/Chromium) | Manifest V3 · JavaScript |
 
 ---
