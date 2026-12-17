@@ -46,7 +46,7 @@ Explore the [project catalog](https://github.com/777SevenSeven/horas-complementa
 
 Continuously updated repositories documenting problem-solving approaches, accepted solutions and verifiable technical rankings.
 
-### 🥇 [HackerRank Solutions](https://github.com/777SevenSeven/HackerRank-Solutions)
+### 🥇 [HackerRank Solutions](https://github.com/777SevenSeven/HackerRank-Solutions) · [HackerRank Profile](https://www.hackerrank.com/profile/andrequeirozz)
 
 56 accepted solutions (100% score) across the C, C++ and Java practice tracks — including a **100% completion of the entire C track** and the **#1 position on the global C leaderboard** (~1.79M ranked users).
 
@@ -102,6 +102,4 @@ Practical cybersecurity training focused on web security, penetration testing fu
 - [LinkedIn](https://www.linkedin.com/in/andre-queirozz/)
 - [HackerRank](https://www.hackerrank.com/profile/andrequeirozz)
 - [TryHackMe](https://tryhackme.com/p/andreQueiroz)
-- [LeetCode](https://leetcode.com/u/777sevenseven/)
-- [Beecrowd](https://judge.beecrowd.com/en/users/statistics/831411)
 - [Email](mailto:andredev33@gmail.com)
