@@ -18,7 +18,7 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 
 | Platform | Distribution & Usage |
 | :--- | :--- |
-| [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 cumulative net installs · ~79 weekly active users |
+| [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 cumulative net installs · 89 weekly active users |
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca) | Published · ~48 weekly active users |
 | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published · 18 downloads (last 365 days) · ~1 daily active user avg (last 365 days) · ~3 DAU recent avg |
 | [Source Code](https://github.com/777SevenSeven/Chromium) | Manifest V3 · JavaScript |
@@ -57,8 +57,8 @@ Continuously updated repositories documenting problem-solving approaches, accept
 
 Documented solutions with Big-O complexity analysis, organized by problem.
 
-- 🏆 **SQL 50: 100% completed**
-- 🧩 **49+ documented solutions**
+- 🏆 **SQL 50 study plan: 100% completed**
+- 🧩 **49 solutions** — 32 Easy · 16 Medium · 1 Hard (MySQL 8.0)
 
 ### 🐝 [Beecrowd Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions) · [Beecrowd Profile](https://judge.beecrowd.com/en/users/statistics/831411)
 
@@ -102,4 +102,6 @@ Practical cybersecurity training focused on web security, penetration testing fu
 - [LinkedIn](https://www.linkedin.com/in/andre-queirozz/)
 - [HackerRank](https://www.hackerrank.com/profile/andrequeirozz)
 - [TryHackMe](https://tryhackme.com/p/andreQueiroz)
+- [LeetCode](https://leetcode.com/u/777sevenseven/)
+- [Beecrowd](https://judge.beecrowd.com/en/users/statistics/831411)
 - [Email](mailto:andredev33@gmail.com)
