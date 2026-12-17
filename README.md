@@ -1,4 +1,8 @@
+# André Queiroz
+
 **Product Management | Software Engineering | MVP Execution**
+
+Computer Engineering student at UTFPR who ships software products end-to-end — from problem discovery and MVP scoping to distribution across app stores — and backs engineering claims with documented, verifiable evidence.
 
 [![DevTools Enabler](https://img.shields.io/badge/DevTools_Enabler-Available_in_3_Browser_Stores-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh)
 
@@ -8,7 +12,7 @@
 
 ---
 
-## 🛠️ 01. Featured Product — DevTools Enabler
+## 01 · Featured Product — DevTools Enabler
 
 A lightweight, Manifest V3 browser extension that restores access to DevTools (F12), context menus and text selection on restrictive websites. Local-first, with no data collection.
 
@@ -16,14 +20,16 @@ A lightweight, Manifest V3 browser extension that restores access to DevTools (F
 | :--- | :--- |
 | [Chrome Web Store](https://chromewebstore.google.com/detail/devtools-enabler/pbnlbadpeblgajhidiopfbfpmkegamfh) | Published · 1,371 cumulative net installs · ~79 weekly active users |
 | [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/devtools-enabler/jjfdmnfhlchaonocgedoalbppkankcca) | Published · ~48 weekly active users |
-| [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published · 18 downloads (365d) · ~1 daily active user avg (365d) · ~3 DAU recent avg | 
+| [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/devtools-enabler/) | Published · 18 downloads (last 365 days) · ~1 daily active user avg (last 365 days) · ~3 DAU recent avg |
 | [Source Code](https://github.com/777SevenSeven/Chromium) | Manifest V3 · JavaScript |
+
+> Metrics snapshot as of **December 2026**. Periods differ per platform (cumulative installs, weekly active users, trailing-365-day downloads) — they are not directly comparable. Source: store dashboards.
 
 ---
 
-## 📚 02. Horas Complementares — Technology Learning Catalog
+## 02 · Featured Project — Horas Complementares
 
-An open catalog of technology learning opportunities, including courses, professional certification programs, bootcamps, specializations, events and educational resources, with offerings from 32 institutions.
+An open catalog of technology learning opportunities — courses, certification programs, bootcamps, specializations, events and educational resources — from **32 institutions**, built to make technology education easier to discover, compare and navigate.
 
 - 🎓 **117 courses** and **5 events** cataloged
 - 🏛️ **32 institutions** documented
@@ -32,13 +38,20 @@ An open catalog of technology learning opportunities, including courses, profess
 - 🏅 **20 digital badge opportunities** cataloged
 - 🔗 **29 public credential and verification links** indexed
 
-Built to make technology education easier to discover, compare and navigate. Explore the [project catalog](https://github.com/777SevenSeven/horas-complementares/blob/main/CATALOG.md), [free opportunities](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/custos/gratuito.md), [learning paths](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/trilhas/) and [repository overview](https://github.com/777SevenSeven/horas-complementares).
+Explore the [project catalog](https://github.com/777SevenSeven/horas-complementares/blob/main/CATALOG.md), [free opportunities](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/custos/gratuito.md), [learning paths](https://github.com/777SevenSeven/horas-complementares/blob/main/collections/trilhas/) and [repository overview](https://github.com/777SevenSeven/horas-complementares).
 
 ---
 
-## 💻 03. Featured Repositories
+## 03 · Engineering Portfolio
 
-Two continuously updated repositories documenting problem-solving approaches, accepted solutions and technical learning.
+Continuously updated repositories documenting problem-solving approaches, accepted solutions and verifiable technical rankings.
+
+### 🥇 [HackerRank Solutions](https://github.com/777SevenSeven/HackerRank-Solutions)
+
+56 accepted solutions (100% score) across the C, C++ and Java practice tracks — including a **100% completion of the entire C track** and the **#1 position on the global C leaderboard** (~1.79M ranked users).
+
+- 📜 **SQL (Advanced)** verified certification
+- 📊 Full methodology and data export documented in the repo
 
 ### ⚡ [LeetCode Solutions](https://github.com/777SevenSeven/Leetcode-Solutions)
 
@@ -58,23 +71,31 @@ Accepted solutions organized by category and difficulty.
 
 ---
 
-## 🛡️ 04. Cybersecurity & Practical Labs
+## 04 · Cybersecurity & Practical Labs
 
 Practical cybersecurity training focused on web security, penetration testing fundamentals, vulnerability analysis and security documentation.
 
-[![TryHackMe Profile](https://raw.githubusercontent.com/777SevenSeven/777SevenSeven/main/assets/thm_propic.png)](https://tryhackme.com/p/andreQueiroz)
+[![TryHackMe Profile](assets/thm_propic.png)](https://tryhackme.com/p/andreQueiroz)
 
-**Training & Credentials**
+**Training in progress**
 - [TryHackMe Profile](https://tryhackme.com/p/andreQueiroz) — Practical cybersecurity labs and progress.
 
-**Practical Projects & Labs**
+**Completed projects**
 
 - [DIO Cybersecurity Bootcamp](https://github.com/777SevenSeven/dio-cybersecurity-bootcamp) — Documented practical exercises and cybersecurity labs developed throughout the training program.
 
 ---
 
-## 📊 05. GitHub Activity
+## 05 · GitHub Activity
 
-[![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=777SevenSeven&show_icons=true&theme=radical&include_all_commits=true&count_private=true)](https://github.com/777SevenSeven)
+[![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=777SevenSeven&show_icons=true&theme=default&include_all_commits=true&count_private=true)](https://github.com/777SevenSeven)
 
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=777SevenSeven&layout=compact&theme=radical)](https://github.com/777SevenSeven)
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=777SevenSeven&layout=compact&theme=default)](https://github.com/777SevenSeven)
+
+---
+
+## 06 · Connect
+
+- [GitHub](https://github.com/777SevenSeven)
+- [HackerRank](https://www.hackerrank.com/profile/andrequeirozz)
+- [TryHackMe](https://tryhackme.com/p/andreQueiroz)
