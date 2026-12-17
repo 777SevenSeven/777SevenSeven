@@ -98,8 +98,8 @@ Practical cybersecurity training focused on web security, penetration testing fu
 
 ## 06 · Connect
 
-- [GitHub](https://github.com/777SevenSeven)
-- [LinkedIn](https://www.linkedin.com/in/andre-queirozz/)
-- [HackerRank](https://www.hackerrank.com/profile/andrequeirozz)
-- [TryHackMe](https://tryhackme.com/p/andreQueiroz)
-- [Email](mailto:andredev33@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-777SevenSeven-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/777SevenSeven)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andre--queirozz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andre-queirozz/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-andrequeirozz-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/andrequeirozz)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Labs-1B1B1B?style=flat-square&logo=tryhackme&logoColor=9FEF00)](https://tryhackme.com/p/andreQueiroz)
+[![Email](https://img.shields.io/badge/Email-andredev33%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:andredev33@gmail.com)
