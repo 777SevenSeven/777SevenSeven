@@ -53,19 +53,21 @@ Continuously updated repositories documenting problem-solving approaches, accept
 - 📜 **SQL (Advanced)** verified certification
 - 📊 Full methodology and data export documented in the repo
 
-### ⚡ [LeetCode Solutions](https://github.com/777SevenSeven/Leetcode-Solutions)
+### ⚡ [LeetCode Solutions](https://github.com/777SevenSeven/Leetcode-Solutions) · [LeetCode Profile](https://leetcode.com/u/777sevenseven/)
 
 Documented solutions with Big-O complexity analysis, organized by problem.
 
 - 🏆 **SQL 50: 100% completed**
 - 🧩 **49+ documented solutions**
 
-### 🐝 [Beecrowd Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions)
+### 🐝 [Beecrowd Resolutions](https://github.com/777SevenSeven/Beecrowd-Resolutions) · [Beecrowd Profile](https://judge.beecrowd.com/en/users/statistics/831411)
 
 Accepted solutions organized by category and difficulty.
 
-- 🎯 **866+ accepted submissions**
-- 🧮 **546 unique problems solved**
+- 🥈 **Top 2 at UTFPR** in the Beecrowd institutional ranking (4,031 students)
+- 🌍 **#174 overall ranking** · 4,851.6 points
+- 🎯 **924 accepted submissions**
+- 🧮 **553 unique problems solved**
 - 🗂️ **7 programming languages + SQL**
 - 📊 Difficulty levels 1–9
 
