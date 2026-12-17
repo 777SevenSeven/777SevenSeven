@@ -97,5 +97,7 @@ Practical cybersecurity training focused on web security, penetration testing fu
 ## 06 · Connect
 
 - [GitHub](https://github.com/777SevenSeven)
+- [LinkedIn](https://www.linkedin.com/in/andre-queirozz/)
 - [HackerRank](https://www.hackerrank.com/profile/andrequeirozz)
 - [TryHackMe](https://tryhackme.com/p/andreQueiroz)
+- [Email](mailto:andredev33@gmail.com)
